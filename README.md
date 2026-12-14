@@ -1,34 +1,35 @@
 # MONARCH BOB
 
-**King of High Stakes**
+**KING OF HIGH STAKES**
 
-Original mascot brand and mobile VIP poker lounge concept.
+An original premium mascot brand and mobile VIP poker lounge concept.
 
-This repository contains the MONARCH BOB brand landing page, designed to be responsive and mobile-friendly.
+## Brand direction
+- Matte black, gold and white visual identity
+- Adult, angular monarch butterfly king mascot
+- Premium, cinematic and mobile-first presentation
+- International-facing brand language (English)
 
 ## Website
+The first responsive landing page is in `index.html`.
+It introduces the character brand, the mobile VIP lounge vision and a direct business-enquiry contact section.
 
-The site is a simple static HTML/CSS page with a visual gallery and direct email contact.
+## Project concept
+1. **Mascot identity** — Monarch Bob as the recognisable face of the brand.
+2. **Content and appearances** — visual storytelling, media and collaborations.
+3. **Mobile VIP lounge** — a black-and-gold touring vehicle concept for hosted experiences.
 
 ## Contact
-
-contact@monarchbob.com
+`contact@monarchbob.com` (placeholder until the mailbox is confirmed).
 
 ## Domain
+Intended domains: `MonarchBob.com` and `MonarchBob.fi`.
+Connect the domain after GitHub Pages publishing has been enabled and DNS is configured.
 
-Primary domain: https://monarchbob.com
+## Publish with GitHub Pages
+Repository Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
 
-## Images
-
-Place the following image files in the repository root next to `index.html`:
-
-- `monarch-bob-logo.png`
-- `monarch-bob-rv-side.png`
-- `monarch-bob-rv-event.png`
-- `monarch-bob-poker-lounge.png`
-
-## Hosting
-
-Prepared for GitHub Pages. Publishing can be enabled in the repository Settings → Pages.
+## Important scope
+This website presents a brand and hospitality concept. It does not offer gambling, take bets, process player funds or promise gaming services. Any future activity involving regulated gambling must be assessed and authorised under the applicable law before launch.
 
 © 2026 MONARCH BOB. All rights reserved.
